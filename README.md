@@ -1,4 +1,4 @@
-> **This fork:** covers for the numb3rs collections pack in Nuvio (Discover, Genres, Themes, Decades, Runtime), replacing its AI-generated covers with real TMDB art. Folders are in `collections.yaml`; slugs match the numb3rs folder ids. Only the `TMDB_API_KEY` secret is needed (no Simkl folders). Everything below is the upstream README.
+> **This fork:** covers for the numb3rs collections pack in Nuvio (Discover, Genres, Themes, Decades, Runtime), replacing its AI-generated covers with real TMDB art. Folders are in `collections.yaml`; slugs match the numb3rs folder ids. Only the `TMDB_API_KEY` secret is needed (no Simkl folders). `Nuvio-Collections.json` is the numb3rs pack pointing at these covers, with the emojis removed from the collection titles (import it on the Nuvio phone page: Collections → Import → URL). Everything below is the upstream README.
 
 # My Nuvio Collection Art
 
