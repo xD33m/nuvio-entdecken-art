@@ -1,3 +1,5 @@
+> **This fork:** covers for the numb3rs collections pack in Nuvio (Discover, Genres, Themes, Decades, Runtime), replacing its AI-generated covers with real TMDB art. Folders are in `collections.yaml`; slugs match the numb3rs folder ids. Only the `TMDB_API_KEY` secret is needed (no Simkl folders). Everything below is the upstream README.
+
 # My Nuvio Collection Art
 
 Rotating artwork for your Nuvio **collection folders**, organized like Kaptain's Collection: genres, moods, networks, streaming services and more, plus folders for your own Simkl lists. Each folder gets a cover built from TMDB backdrops or posters, in one of four designs, with your title on top. A GitHub Action rebuilds the covers every night and serves them from GitHub at links that never change.
