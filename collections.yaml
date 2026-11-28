@@ -45,16 +45,16 @@ categories:
       - { slug: action,      title: Action,      source: { genres: [Action] } }
       - { slug: animation,   title: Animation,   source: { genres: [Animation] } }
       - { slug: anime,       title: Anime,       source: { media: both, genres: [Animation], language: ja, min_votes: 600 } }
-      - { slug: comedy,      title: Comedy,      source: { genres: [Comedy] } }
-      - { slug: crime,       title: Crime,       source: { genres: [Crime] } }
+      - { slug: comedy,      title: Comedy,      source: { genres: [Comedy], filters: { vote_average.gte: 7, without_genres: "16" } } }
+      - { slug: crime,       title: Crime,       source: { genres: [Crime], filters: { vote_average.gte: 7, without_genres: "16|878" } } }
       - { slug: documentary, title: Documentary, source: { genres: [Documentary], min_votes: 300 } }
       - { slug: drama,       title: Drama,       source: { genres: [Drama] } }
       - { slug: family,      title: Family,      source: { genres: [Family] } }
-      - { slug: fantasy,     title: Fantasy,     source: { genres: [Fantasy] } }
+      - { slug: fantasy,     title: Fantasy,     source: { genres: [Fantasy], filters: { vote_average.gte: 7, without_genres: "16" } } }
       - { slug: history,     title: History,     source: { any_genres: [History, War], min_votes: 1000 } }
       - { slug: horror,      title: Horror,      source: { genres: [Horror], filters: { vote_average.gte: 6.5 } } }
       - { slug: music,       title: Music,       source: { genres: [Music], min_votes: 500 } }
-      - { slug: mystery,     title: Mystery,     source: { genres: [Mystery] } }
+      - { slug: mystery,     title: Mystery,     source: { genres: [Mystery], filters: { vote_average.gte: 7, without_genres: "16" } } }
       - { slug: talk,        title: Talk,        source: { media: tv, genres: [Talk], min_votes: 150, filters: { vote_average.gte: 6 } } }
       - { slug: reality,     title: Reality,     source: { media: tv, genres: [Reality], min_votes: 150, filters: { vote_average.gte: 6 } } }
       - { slug: romance,     title: Romance,     source: { genres: [Romance] } }
@@ -70,7 +70,7 @@ categories:
       - { slug: time-travel,     title: Time Travel,     source: { filters: { with_keywords: "4379|10854|186760", with_genres: "878", vote_average.gte: 6.5 } } }
       - { slug: revenge,         title: Revenge,         source: { filters: { with_keywords: "9748|232766|155244", with_genres: "28|53", vote_average.gte: 6.5 } } }
       - { slug: spy,             title: Spy,             source: { filters: { with_keywords: "470|5265|4289|4654|3637", with_genres: "28|53", vote_average.gte: 6.5 } } }
-      - { slug: magic,           title: Magic,           source: { filters: { with_keywords: "2343|177912|5147|40931|10821", with_genres: "14", vote_average.gte: 6.5 } } }
+      - { slug: magic,           title: Magic,           source: { filters: { with_keywords: "2343|177912|5147|40931|10821", with_genres: "14", without_genres: "16", vote_average.gte: 6.5 } } }
       - { slug: k-drama,         title: K-Drama,         source: { media: tv, genres: [Drama], countries: [KR], language: ko, min_votes: 150, filters: { vote_average.gte: 7.5 } } }
       - { slug: treasure-hunt,   title: Treasure Hunt,   source: { min_votes: 300, filters: { with_keywords: "6956|208278|11088|215470|41586", with_genres: "12|28", vote_average.gte: 6 } } }
       - { slug: romantic-comedy, title: Romantic Comedy, source: { genres: [Comedy, Romance], min_votes: 1000, filters: { vote_average.gte: 6.5 } } }
@@ -78,7 +78,7 @@ categories:
       - { slug: superhero,       title: Superhero,       source: { min_votes: 3000, filters: { with_keywords: "9715|155030|33637|158456", with_genres: "28|878", vote_average.gte: 6.5 } } }
       - { slug: space,           title: Space,           source: { filters: { with_keywords: "9882|3801|252937|14626|161176", with_genres: "878|12", vote_average.gte: 6.5 } } }
       - { slug: martial-arts,    title: Martial Arts,    source: { min_votes: 300, filters: { with_keywords: "779|780|3436|156159|156162|14731", with_genres: "28", vote_average.gte: 6.5 } } }
-      - { slug: vampire,         title: Vampire,         source: { min_votes: 300, filters: { with_keywords: "3133|9259|342966|4978|185629", with_genres: "27|14", vote_average.gte: 6 } } }
+      - { slug: vampire,         title: Vampire,         source: { min_votes: 300, filters: { with_keywords: "3133|9259|342966|4978|185629", with_genres: "27|14", without_genres: "16", vote_average.gte: 6 } } }
       - { slug: satire,          title: Satire,          source: { filters: { with_keywords: "8201|169086|11514|252201|362329", with_genres: "35", vote_average.gte: 6.5 } } }
 
   # ── Decades (landscape tiles) ────────────────────────────────────────────
@@ -95,12 +95,20 @@ categories:
       - { slug: 1960s, title: 1960s, source: { years: [1960, 1969], min_votes: 500 } }
       - { slug: 1950s, title: 1950s, source: { years: [1950, 1959], min_votes: 300 } }
 
-  # ── Runtime (landscape tiles). Same runtime bounds as the numb3rs catalogs ──
+  # ── Runtime (landscape tiles). Hand-picked: TMDB's runtime filter let through Toy Story 3
+  #    (103 min) as Short and The Batman (177 min) as Epic. Bounds as in the numb3rs catalogs.
   - name: runtime
     design: backdrop
-    source: { media: movie, min_votes: 2000 }
     folders:
-      - { slug: short,    title: "Short",    source: { filters: { with_runtime.lte: 89, vote_average.gte: 7 } } }
-      - { slug: standard, title: "Standard", source: { filters: { with_runtime.gte: 90, with_runtime.lte: 150, vote_average.gte: 7.5 } } }
-      - { slug: long,     title: "Long",     source: { filters: { with_runtime.gte: 151, with_runtime.lte: 180, vote_average.gte: 7 } } }
-      - { slug: epic,     title: "Epic",     source: { min_votes: 500, filters: { with_runtime.gte: 181, vote_average.gte: 7 } } }
+      # under 90 min: Toy Story, The Lion King, My Neighbor Totoro, Run Lola Run, Airplane!, Beauty and the Beast,
+      # Fantastic Mr. Fox, Chicken Run, The Iron Giant, Grave of the Fireflies
+      - { slug: short,    title: "Short",    source: { type: titles, items: ["movie/862", "movie/8587", "movie/8392", "movie/104", "movie/813", "movie/10020", "movie/10315", "movie/7443", "movie/10386", "movie/12477"] } }
+      # 90-150 min: The Matrix, Back to the Future, Jurassic Park, Parasite, Spirited Away, The Shawshank Redemption,
+      # Forrest Gump, Inception, Mad Max: Fury Road, Alien
+      - { slug: standard, title: "Standard", source: { type: titles, items: ["movie/603", "movie/105", "movie/329", "movie/496243", "movie/129", "movie/278", "movie/13", "movie/27205", "movie/76341", "movie/348"] } }
+      # 151-180 min: Interstellar, The Dark Knight, The Godfather, Pulp Fiction, Saving Private Ryan, Gladiator,
+      # Dune: Part Two, Oppenheimer, Django Unchained, Heat
+      - { slug: long,     title: "Long",     source: { type: titles, items: ["movie/157336", "movie/155", "movie/238", "movie/680", "movie/857", "movie/98", "movie/693134", "movie/872585", "movie/68718", "movie/949"] } }
+      # over 180 min: The Return of the King, Avengers: Endgame, The Irishman, Titanic, Schindler's List,
+      # The Godfather Part II, Lawrence of Arabia, Seven Samurai, The Green Mile, Killers of the Flower Moon
+      - { slug: epic,     title: "Epic",     source: { type: titles, items: ["movie/122", "movie/299534", "movie/398978", "movie/597", "movie/424", "movie/240", "movie/947", "movie/346", "movie/497", "movie/466420"] } }
