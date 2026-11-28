@@ -2,7 +2,7 @@ name: Rotate collection art
 
 on:
   schedule:
-    - cron: "17 9 * * *"        # nightly, 09:17 UTC (≈ 2 AM Pacific)
+    - cron: "17 9 * * 1"        # weekly, Mondays 09:17 UTC (10:17 Berlin in winter)
   workflow_dispatch:            # "Run workflow" button in the Actions tab
   push:
     branches: [main]
@@ -53,7 +53,7 @@ jobs:
         run: python generate.py
 
       # The images live on a separate "art" branch that is replaced with a single fresh
-      # commit every night. URLs never change, and the repo doesn't grow by a few MB a day.
+      # commit on every run. URLs never change, and the repo doesn't grow with each run.
       - name: Publish to art branch
         run: |
           mkdir -p "$RUNNER_TEMP/pub"

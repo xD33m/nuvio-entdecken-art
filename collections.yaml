@@ -1,7 +1,7 @@
 # ─────────────────────────────────────────────────────────────────────────────
 #  Covers for the Nuvio "Entdecken" profile: the numb3rs collections pack
 #  (Discover, Genres, Themes, Decades, Runtime), replacing its AI-generated covers.
-#  Built nightly from real TMDB art by generate.py (D15F/my-collection-art).
+#  Built weekly (Mondays) from real TMDB art by generate.py (D15F/my-collection-art).
 #
 #     art/<category>/<slug>/cover.jpg   2:3   used for Genres and Themes (poster tiles)
 #     art/<category>/<slug>/wide.jpg    16:9  used for Discover, Decades, Runtime
