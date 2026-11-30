@@ -1,0 +1,1841 @@
+{
+  "generated": "2026-11-30T22:29:08+00:00",
+  "seed": "2026-11-30",
+  "collections": [
+    {
+      "path": "discover/popular",
+      "slug": "popular",
+      "title": "Popular",
+      "category": "Discover",
+      "design": "fan",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/popular/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/popular/wide.jpg",
+      "designs": {
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/popular/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/popular/fan/wide.jpg"
+        },
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/popular/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/popular/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/popular/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/popular/spotlight/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/popular/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/popular/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "The Odyssey",
+        "Iron Man",
+        "The Wire"
+      ],
+      "tmdb": [
+        "movie/1368337",
+        "movie/1726",
+        "tv/1438"
+      ]
+    },
+    {
+      "path": "discover/trending",
+      "slug": "trending",
+      "title": "Trending",
+      "category": "Discover",
+      "design": "fan",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/trending/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/trending/wide.jpg",
+      "designs": {
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/trending/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/trending/fan/wide.jpg"
+        },
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/trending/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/trending/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/trending/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/trending/spotlight/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/trending/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/trending/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Hexed",
+        "Focker In-Law",
+        "Way of the Warrior Kid"
+      ],
+      "tmdb": [
+        "movie/1538497",
+        "movie/1400336",
+        "movie/1280115"
+      ]
+    },
+    {
+      "path": "discover/top-rated",
+      "slug": "top-rated",
+      "title": "Top Rated",
+      "category": "Discover",
+      "design": "fan",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/top-rated/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/top-rated/wide.jpg",
+      "designs": {
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/top-rated/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/top-rated/fan/wide.jpg"
+        },
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/top-rated/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/top-rated/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/top-rated/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/top-rated/spotlight/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/top-rated/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/discover/top-rated/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "The Lord of the Rings: The Return of the King",
+        "12 Angry Men",
+        "Schindler's List"
+      ],
+      "tmdb": [
+        "movie/122",
+        "movie/389",
+        "movie/424"
+      ]
+    },
+    {
+      "path": "genres/action",
+      "slug": "action",
+      "title": "Action",
+      "category": "Genres",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/action/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/action/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/action/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/action/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/action/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/action/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/action/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/action/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/action/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/action/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Godzilla Minus One"
+      ],
+      "tmdb": [
+        "movie/940721"
+      ]
+    },
+    {
+      "path": "genres/animation",
+      "slug": "animation",
+      "title": "Animation",
+      "category": "Genres",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/animation/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/animation/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/animation/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/animation/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/animation/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/animation/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/animation/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/animation/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/animation/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/animation/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Shrek"
+      ],
+      "tmdb": [
+        "movie/808"
+      ]
+    },
+    {
+      "path": "genres/anime",
+      "slug": "anime",
+      "title": "Anime",
+      "category": "Genres",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/anime/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/anime/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/anime/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/anime/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/anime/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/anime/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/anime/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/anime/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/anime/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/anime/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Kiki's Delivery Service"
+      ],
+      "tmdb": [
+        "movie/16859"
+      ]
+    },
+    {
+      "path": "genres/comedy",
+      "slug": "comedy",
+      "title": "Comedy",
+      "category": "Genres",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/comedy/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/comedy/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/comedy/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/comedy/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/comedy/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/comedy/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/comedy/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/comedy/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/comedy/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/comedy/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Forrest Gump"
+      ],
+      "tmdb": [
+        "movie/13"
+      ]
+    },
+    {
+      "path": "genres/crime",
+      "slug": "crime",
+      "title": "Crime",
+      "category": "Genres",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/crime/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/crime/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/crime/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/crime/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/crime/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/crime/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/crime/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/crime/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/crime/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/crime/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "The Dark Knight Rises"
+      ],
+      "tmdb": [
+        "movie/49026"
+      ]
+    },
+    {
+      "path": "genres/documentary",
+      "slug": "documentary",
+      "title": "Documentary",
+      "category": "Genres",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/documentary/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/documentary/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/documentary/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/documentary/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/documentary/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/documentary/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/documentary/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/documentary/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/documentary/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/documentary/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Free Solo"
+      ],
+      "tmdb": [
+        "movie/515042"
+      ]
+    },
+    {
+      "path": "genres/drama",
+      "slug": "drama",
+      "title": "Drama",
+      "category": "Genres",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/drama/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/drama/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/drama/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/drama/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/drama/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/drama/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/drama/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/drama/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/drama/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/drama/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Parasite"
+      ],
+      "tmdb": [
+        "movie/496243"
+      ]
+    },
+    {
+      "path": "genres/family",
+      "slug": "family",
+      "title": "Family",
+      "category": "Genres",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/family/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/family/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/family/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/family/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/family/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/family/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/family/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/family/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/family/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/family/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Spirited Away"
+      ],
+      "tmdb": [
+        "movie/129"
+      ]
+    },
+    {
+      "path": "genres/fantasy",
+      "slug": "fantasy",
+      "title": "Fantasy",
+      "category": "Genres",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/fantasy/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/fantasy/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/fantasy/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/fantasy/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/fantasy/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/fantasy/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/fantasy/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/fantasy/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/fantasy/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/fantasy/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Harry Potter and the Deathly Hallows: Part 1"
+      ],
+      "tmdb": [
+        "movie/12444"
+      ]
+    },
+    {
+      "path": "genres/history",
+      "slug": "history",
+      "title": "History",
+      "category": "Genres",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/history/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/history/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/history/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/history/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/history/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/history/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/history/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/history/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/history/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/history/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Braveheart"
+      ],
+      "tmdb": [
+        "movie/197"
+      ]
+    },
+    {
+      "path": "genres/horror",
+      "slug": "horror",
+      "title": "Horror",
+      "category": "Genres",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/horror/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/horror/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/horror/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/horror/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/horror/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/horror/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/horror/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/horror/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/horror/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/horror/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "The Shining"
+      ],
+      "tmdb": [
+        "movie/694"
+      ]
+    },
+    {
+      "path": "genres/music",
+      "slug": "music",
+      "title": "Music",
+      "category": "Genres",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/music/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/music/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/music/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/music/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/music/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/music/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/music/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/music/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/music/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/music/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Dirty Dancing"
+      ],
+      "tmdb": [
+        "movie/88"
+      ]
+    },
+    {
+      "path": "genres/mystery",
+      "slug": "mystery",
+      "title": "Mystery",
+      "category": "Genres",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/mystery/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/mystery/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/mystery/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/mystery/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/mystery/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/mystery/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/mystery/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/mystery/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/mystery/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/mystery/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "The Thing"
+      ],
+      "tmdb": [
+        "movie/1091"
+      ]
+    },
+    {
+      "path": "genres/talk",
+      "slug": "talk",
+      "title": "Talk",
+      "category": "Genres",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/talk/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/talk/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/talk/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/talk/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/talk/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/talk/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/talk/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/talk/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/talk/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/talk/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Last Week Tonight with John Oliver"
+      ],
+      "tmdb": [
+        "tv/60694"
+      ]
+    },
+    {
+      "path": "genres/reality",
+      "slug": "reality",
+      "title": "Reality",
+      "category": "Genres",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/reality/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/reality/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/reality/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/reality/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/reality/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/reality/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/reality/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/reality/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/reality/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/reality/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "WWE Friday Night SmackDown"
+      ],
+      "tmdb": [
+        "tv/1549"
+      ]
+    },
+    {
+      "path": "genres/romance",
+      "slug": "romance",
+      "title": "Romance",
+      "category": "Genres",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/romance/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/romance/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/romance/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/romance/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/romance/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/romance/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/romance/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/romance/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/romance/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/romance/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "My Fault"
+      ],
+      "tmdb": [
+        "movie/1010581"
+      ]
+    },
+    {
+      "path": "genres/thriller",
+      "slug": "thriller",
+      "title": "Thriller",
+      "category": "Genres",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/thriller/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/thriller/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/thriller/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/thriller/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/thriller/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/thriller/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/thriller/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/thriller/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/thriller/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/thriller/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "The Hunger Games"
+      ],
+      "tmdb": [
+        "movie/70160"
+      ]
+    },
+    {
+      "path": "genres/tv",
+      "slug": "tv",
+      "title": "TV Movies",
+      "category": "Genres",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/tv/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/tv/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/tv/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/tv/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/tv/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/tv/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/tv/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/tv/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/tv/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/tv/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Descendants"
+      ],
+      "tmdb": [
+        "movie/277217"
+      ]
+    },
+    {
+      "path": "genres/western",
+      "slug": "western",
+      "title": "Western",
+      "category": "Genres",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/western/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/western/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/western/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/western/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/western/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/western/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/western/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/western/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/western/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/genres/western/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "The Good, the Bad and the Ugly"
+      ],
+      "tmdb": [
+        "movie/429"
+      ]
+    },
+    {
+      "path": "themes/time-travel",
+      "slug": "time-travel",
+      "title": "Time Travel",
+      "category": "Themes",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/time-travel/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/time-travel/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/time-travel/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/time-travel/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/time-travel/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/time-travel/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/time-travel/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/time-travel/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/time-travel/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/time-travel/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "The End of Oak Street"
+      ],
+      "tmdb": [
+        "movie/1101383"
+      ]
+    },
+    {
+      "path": "themes/revenge",
+      "slug": "revenge",
+      "title": "Revenge",
+      "category": "Themes",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/revenge/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/revenge/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/revenge/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/revenge/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/revenge/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/revenge/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/revenge/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/revenge/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/revenge/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/revenge/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Face/Off"
+      ],
+      "tmdb": [
+        "movie/754"
+      ]
+    },
+    {
+      "path": "themes/spy",
+      "slug": "spy",
+      "title": "Spy",
+      "category": "Themes",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/spy/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/spy/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/spy/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/spy/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/spy/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/spy/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/spy/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/spy/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/spy/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/spy/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Inception"
+      ],
+      "tmdb": [
+        "movie/27205"
+      ]
+    },
+    {
+      "path": "themes/magic",
+      "slug": "magic",
+      "title": "Magic",
+      "category": "Themes",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/magic/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/magic/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/magic/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/magic/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/magic/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/magic/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/magic/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/magic/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/magic/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/magic/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Wicked"
+      ],
+      "tmdb": [
+        "movie/402431"
+      ]
+    },
+    {
+      "path": "themes/k-drama",
+      "slug": "k-drama",
+      "title": "K-Drama",
+      "category": "Themes",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/k-drama/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/k-drama/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/k-drama/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/k-drama/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/k-drama/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/k-drama/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/k-drama/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/k-drama/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/k-drama/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/k-drama/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Bloodhounds"
+      ],
+      "tmdb": [
+        "tv/127529"
+      ]
+    },
+    {
+      "path": "themes/treasure-hunt",
+      "slug": "treasure-hunt",
+      "title": "Treasure Hunt",
+      "category": "Themes",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/treasure-hunt/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/treasure-hunt/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/treasure-hunt/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/treasure-hunt/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/treasure-hunt/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/treasure-hunt/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/treasure-hunt/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/treasure-hunt/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/treasure-hunt/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/treasure-hunt/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "The Adventures of Tintin"
+      ],
+      "tmdb": [
+        "movie/17578"
+      ]
+    },
+    {
+      "path": "themes/romantic-comedy",
+      "slug": "romantic-comedy",
+      "title": "Romantic Comedy",
+      "category": "Themes",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/romantic-comedy/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/romantic-comedy/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/romantic-comedy/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/romantic-comedy/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/romantic-comedy/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/romantic-comedy/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/romantic-comedy/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/romantic-comedy/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/romantic-comedy/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/romantic-comedy/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "The Holiday"
+      ],
+      "tmdb": [
+        "movie/1581"
+      ]
+    },
+    {
+      "path": "themes/coming-of-age",
+      "slug": "coming-of-age",
+      "title": "Coming of Age",
+      "category": "Themes",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/coming-of-age/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/coming-of-age/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/coming-of-age/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/coming-of-age/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/coming-of-age/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/coming-of-age/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/coming-of-age/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/coming-of-age/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/coming-of-age/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/coming-of-age/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Dead Poets Society"
+      ],
+      "tmdb": [
+        "movie/207"
+      ]
+    },
+    {
+      "path": "themes/superhero",
+      "slug": "superhero",
+      "title": "Superhero",
+      "category": "Themes",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/superhero/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/superhero/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/superhero/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/superhero/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/superhero/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/superhero/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/superhero/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/superhero/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/superhero/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/superhero/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Deadpool & Wolverine"
+      ],
+      "tmdb": [
+        "movie/533535"
+      ]
+    },
+    {
+      "path": "themes/space",
+      "slug": "space",
+      "title": "Space",
+      "category": "Themes",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/space/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/space/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/space/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/space/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/space/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/space/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/space/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/space/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/space/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/space/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Armageddon"
+      ],
+      "tmdb": [
+        "movie/95"
+      ]
+    },
+    {
+      "path": "themes/martial-arts",
+      "slug": "martial-arts",
+      "title": "Martial Arts",
+      "category": "Themes",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/martial-arts/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/martial-arts/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/martial-arts/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/martial-arts/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/martial-arts/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/martial-arts/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/martial-arts/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/martial-arts/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/martial-arts/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/martial-arts/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Avatar Aang: The Last Airbender"
+      ],
+      "tmdb": [
+        "movie/980431"
+      ]
+    },
+    {
+      "path": "themes/vampire",
+      "slug": "vampire",
+      "title": "Vampire",
+      "category": "Themes",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/vampire/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/vampire/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/vampire/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/vampire/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/vampire/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/vampire/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/vampire/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/vampire/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/vampire/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/vampire/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Blade"
+      ],
+      "tmdb": [
+        "movie/36647"
+      ]
+    },
+    {
+      "path": "themes/satire",
+      "slug": "satire",
+      "title": "Satire",
+      "category": "Themes",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/satire/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/satire/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/satire/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/satire/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/satire/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/satire/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/satire/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/satire/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/satire/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/themes/satire/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "The Favourite"
+      ],
+      "tmdb": [
+        "movie/375262"
+      ]
+    },
+    {
+      "path": "decades/2020s",
+      "slug": "2020s",
+      "title": "2020s",
+      "category": "Decades",
+      "design": "mosaic",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2020s/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2020s/wide.jpg",
+      "designs": {
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2020s/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2020s/mosaic/wide.jpg"
+        },
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2020s/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2020s/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2020s/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2020s/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2020s/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2020s/fan/wide.jpg"
+        }
+      },
+      "built_from": [
+        "The Shadow's Edge",
+        "Project Hail Mary",
+        "Dune: Part Two",
+        "Coyote vs. Acme",
+        "Thunderbolts*",
+        "Godzilla Minus One",
+        "Colony",
+        "Obsession",
+        "The Batman",
+        "Toy Story 5",
+        "The Odyssey",
+        "Michael",
+        "Resident Evil",
+        "Spider-Man: No Way Home",
+        "Deadpool & Wolverine",
+        "Avatar: Fire and Ash",
+        "Dune",
+        "Disclosure Day"
+      ],
+      "tmdb": [
+        "movie/1419406",
+        "movie/687163",
+        "movie/693134",
+        "movie/1204680",
+        "movie/986056",
+        "movie/940721",
+        "movie/1375646",
+        "movie/1339713",
+        "movie/414906",
+        "movie/1084244",
+        "movie/1368337",
+        "movie/936075",
+        "movie/1423191",
+        "movie/634649",
+        "movie/533535",
+        "movie/83533",
+        "movie/438631",
+        "movie/1275779"
+      ]
+    },
+    {
+      "path": "decades/2010s",
+      "slug": "2010s",
+      "title": "2010s",
+      "category": "Decades",
+      "design": "mosaic",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2010s/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2010s/wide.jpg",
+      "designs": {
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2010s/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2010s/mosaic/wide.jpg"
+        },
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2010s/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2010s/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2010s/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2010s/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2010s/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2010s/fan/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Spider-Man: Homecoming",
+        "The Avengers",
+        "Avengers: Age of Ultron",
+        "The Hunger Games: Catching Fire",
+        "The Hobbit: An Unexpected Journey",
+        "Django Unchained",
+        "Interstellar",
+        "The Hunger Games",
+        "Inception",
+        "Gone Girl",
+        "Coco",
+        "Parasite",
+        "Your Name.",
+        "Avengers: Infinity War",
+        "Captain America: Civil War",
+        "Whiplash",
+        "Blade Runner 2049",
+        "The Wolf of Wall Street"
+      ],
+      "tmdb": [
+        "movie/315635",
+        "movie/24428",
+        "movie/99861",
+        "movie/101299",
+        "movie/49051",
+        "movie/68718",
+        "movie/157336",
+        "movie/70160",
+        "movie/27205",
+        "movie/210577",
+        "movie/354912",
+        "movie/496243",
+        "movie/372058",
+        "movie/299536",
+        "movie/271110",
+        "movie/244786",
+        "movie/335984",
+        "movie/106646"
+      ]
+    },
+    {
+      "path": "decades/2000s",
+      "slug": "2000s",
+      "title": "2000s",
+      "category": "Decades",
+      "design": "mosaic",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2000s/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2000s/wide.jpg",
+      "designs": {
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2000s/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2000s/mosaic/wide.jpg"
+        },
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2000s/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2000s/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2000s/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2000s/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2000s/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/2000s/fan/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Harry Potter and the Chamber of Secrets",
+        "Spirited Away",
+        "Finding Nemo",
+        "Oldboy",
+        "The Lord of the Rings: The Fellowship of the Ring",
+        "Harry Potter and the Prisoner of Azkaban",
+        "Harry Potter and the Philosopher's Stone",
+        "Iron Man",
+        "The Lord of the Rings: The Two Towers",
+        "Shrek",
+        "Coraline",
+        "Howl's Moving Castle",
+        "Spider-Man",
+        "Harry Potter and the Goblet of Fire",
+        "Harry Potter and the Order of the Phoenix",
+        "Memento",
+        "Batman Begins",
+        "The Dark Knight"
+      ],
+      "tmdb": [
+        "movie/672",
+        "movie/129",
+        "movie/12",
+        "movie/670",
+        "movie/120",
+        "movie/673",
+        "movie/671",
+        "movie/1726",
+        "movie/121",
+        "movie/808",
+        "movie/14836",
+        "movie/4935",
+        "movie/557",
+        "movie/674",
+        "movie/675",
+        "movie/77",
+        "movie/272",
+        "movie/155"
+      ]
+    },
+    {
+      "path": "decades/1990s",
+      "slug": "1990s",
+      "title": "1990s",
+      "category": "Decades",
+      "design": "mosaic",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1990s/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1990s/wide.jpg",
+      "designs": {
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1990s/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1990s/mosaic/wide.jpg"
+        },
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1990s/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1990s/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1990s/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1990s/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1990s/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1990s/fan/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Titanic",
+        "The Usual Suspects",
+        "Fight Club",
+        "The Lion King",
+        "Terminator 2: Judgment Day",
+        "The Shawshank Redemption",
+        "GoodFellas",
+        "Toy Story",
+        "Schindler's List",
+        "Forrest Gump",
+        "Pulp Fiction",
+        "The Sixth Sense",
+        "The Truman Show",
+        "Se7en",
+        "The Green Mile",
+        "Léon: The Professional",
+        "Home Alone",
+        "Princess Mononoke"
+      ],
+      "tmdb": [
+        "movie/597",
+        "movie/629",
+        "movie/550",
+        "movie/8587",
+        "movie/280",
+        "movie/278",
+        "movie/769",
+        "movie/862",
+        "movie/424",
+        "movie/13",
+        "movie/680",
+        "movie/745",
+        "movie/37165",
+        "movie/807",
+        "movie/497",
+        "movie/101",
+        "movie/771",
+        "movie/128"
+      ]
+    },
+    {
+      "path": "decades/1980s",
+      "slug": "1980s",
+      "title": "1980s",
+      "category": "Decades",
+      "design": "mosaic",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1980s/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1980s/wide.jpg",
+      "designs": {
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1980s/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1980s/mosaic/wide.jpg"
+        },
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1980s/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1980s/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1980s/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1980s/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1980s/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1980s/fan/wide.jpg"
+        }
+      },
+      "built_from": [
+        "E.T. the Extra-Terrestrial",
+        "Warriors of the Wind",
+        "National Lampoon's Christmas Vacation",
+        "Dead Poets Society",
+        "Raiders of the Lost Ark",
+        "The Thing",
+        "Top Gun",
+        "Back to the Future",
+        "Castle in the Sky",
+        "The Empire Strikes Back",
+        "Kiki's Delivery Service",
+        "My Neighbor Totoro",
+        "A Nightmare on Elm Street",
+        "The Shining",
+        "Scarface",
+        "Blade Runner",
+        "Die Hard",
+        "Aliens"
+      ],
+      "tmdb": [
+        "movie/601",
+        "movie/81",
+        "movie/5825",
+        "movie/207",
+        "movie/85",
+        "movie/1091",
+        "movie/744",
+        "movie/105",
+        "movie/10515",
+        "movie/1891",
+        "movie/16859",
+        "movie/8392",
+        "movie/377",
+        "movie/694",
+        "movie/111",
+        "movie/78",
+        "movie/562",
+        "movie/679"
+      ]
+    },
+    {
+      "path": "decades/1970s",
+      "slug": "1970s",
+      "title": "1970s",
+      "category": "Decades",
+      "design": "mosaic",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1970s/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1970s/wide.jpg",
+      "designs": {
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1970s/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1970s/mosaic/wide.jpg"
+        },
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1970s/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1970s/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1970s/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1970s/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1970s/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1970s/fan/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Star Wars",
+        "One Flew Over the Cuckoo's Nest",
+        "The Texas Chain Saw Massacre",
+        "The Godfather",
+        "Rocky II",
+        "Apocalypse Now",
+        "Grease",
+        "Carrie",
+        "Close Encounters of the Third Kind",
+        "The Godfather Part II",
+        "Rocky",
+        "Taxi Driver",
+        "Superman",
+        "Jaws",
+        "Alien",
+        "A Clockwork Orange",
+        "The Exorcist",
+        "The Deer Hunter"
+      ],
+      "tmdb": [
+        "movie/11",
+        "movie/510",
+        "movie/30497",
+        "movie/238",
+        "movie/1367",
+        "movie/28",
+        "movie/621",
+        "movie/7340",
+        "movie/840",
+        "movie/240",
+        "movie/1366",
+        "movie/103",
+        "movie/1924",
+        "movie/578",
+        "movie/348",
+        "movie/185",
+        "movie/9552",
+        "movie/11778"
+      ]
+    },
+    {
+      "path": "decades/1960s",
+      "slug": "1960s",
+      "title": "1960s",
+      "category": "Decades",
+      "design": "mosaic",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1960s/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1960s/wide.jpg",
+      "designs": {
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1960s/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1960s/mosaic/wide.jpg"
+        },
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1960s/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1960s/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1960s/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1960s/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1960s/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1960s/fan/wide.jpg"
+        }
+      },
+      "built_from": [
+        "The Magnificent Seven",
+        "Planet of the Apes",
+        "The Graduate",
+        "The Jungle Book",
+        "High and Low",
+        "Psycho",
+        "2001: A Space Odyssey",
+        "From Russia with Love",
+        "Once Upon a Time in the West",
+        "The Sound of Music",
+        "Breakfast at Tiffany's",
+        "One Hundred and One Dalmatians",
+        "Harakiri",
+        "Lawrence of Arabia",
+        "Mary Poppins",
+        "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
+        "Goldfinger",
+        "For a Few Dollars More"
+      ],
+      "tmdb": [
+        "movie/966",
+        "movie/871",
+        "movie/37247",
+        "movie/9325",
+        "movie/12493",
+        "movie/539",
+        "movie/62",
+        "movie/657",
+        "movie/335",
+        "movie/15121",
+        "movie/164",
+        "movie/12230",
+        "movie/14537",
+        "movie/947",
+        "movie/433",
+        "movie/935",
+        "movie/658",
+        "movie/938"
+      ]
+    },
+    {
+      "path": "decades/1950s",
+      "slug": "1950s",
+      "title": "1950s",
+      "category": "Decades",
+      "design": "mosaic",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1950s/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1950s/wide.jpg",
+      "designs": {
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1950s/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1950s/mosaic/wide.jpg"
+        },
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1950s/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1950s/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1950s/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1950s/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1950s/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/decades/1950s/fan/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Godzilla",
+        "Rashomon",
+        "Ben-Hur",
+        "The Bridge on the River Kwai",
+        "Sunset Boulevard",
+        "North by Northwest",
+        "Cinderella",
+        "12 Angry Men",
+        "Rear Window",
+        "Seven Samurai",
+        "Lady and the Tramp",
+        "Some Like It Hot",
+        "Peter Pan",
+        "Singin' in the Rain",
+        "Vertigo",
+        "Alice in Wonderland",
+        "East of Eden",
+        "Roman Holiday"
+      ],
+      "tmdb": [
+        "movie/1678",
+        "movie/548",
+        "movie/665",
+        "movie/826",
+        "movie/599",
+        "movie/213",
+        "movie/11224",
+        "movie/389",
+        "movie/567",
+        "movie/346",
+        "movie/10340",
+        "movie/239",
+        "movie/10693",
+        "movie/872",
+        "movie/426",
+        "movie/12092",
+        "movie/220",
+        "movie/804"
+      ]
+    },
+    {
+      "path": "runtime/short",
+      "slug": "short",
+      "title": "Short",
+      "category": "Runtime",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/short/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/short/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/short/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/short/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/short/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/short/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/short/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/short/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/short/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/short/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Grave of the Fireflies"
+      ],
+      "tmdb": [
+        "movie/12477"
+      ]
+    },
+    {
+      "path": "runtime/standard",
+      "slug": "standard",
+      "title": "Standard",
+      "category": "Runtime",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/standard/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/standard/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/standard/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/standard/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/standard/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/standard/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/standard/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/standard/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/standard/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/standard/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Back to the Future"
+      ],
+      "tmdb": [
+        "movie/105"
+      ]
+    },
+    {
+      "path": "runtime/long",
+      "slug": "long",
+      "title": "Long",
+      "category": "Runtime",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/long/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/long/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/long/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/long/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/long/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/long/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/long/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/long/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/long/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/long/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "Django Unchained"
+      ],
+      "tmdb": [
+        "movie/68718"
+      ]
+    },
+    {
+      "path": "runtime/epic",
+      "slug": "epic",
+      "title": "Epic",
+      "category": "Runtime",
+      "design": "backdrop",
+      "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/epic/cover.jpg",
+      "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/epic/wide.jpg",
+      "designs": {
+        "backdrop": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/epic/backdrop/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/epic/backdrop/wide.jpg"
+        },
+        "spotlight": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/epic/spotlight/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/epic/spotlight/wide.jpg"
+        },
+        "fan": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/epic/fan/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/epic/fan/wide.jpg"
+        },
+        "mosaic": {
+          "cover_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/epic/mosaic/cover.jpg",
+          "wide_url": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/runtime/epic/mosaic/wide.jpg"
+        }
+      },
+      "built_from": [
+        "The Irishman"
+      ],
+      "tmdb": [
+        "movie/398978"
+      ]
+    }
+  ]
+}
