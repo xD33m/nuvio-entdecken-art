@@ -564,22 +564,6 @@
         "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/05-ufotable.png&w=960&output=webp&q=85"
       },
       {
-        "id": "anime.studios.wit-studio",
-        "title": "WIT Studio",
-        "tileShape": "LANDSCAPE",
-        "hideTitle": true,
-        "focusGifEnabled": false,
-        "catalogSources": [
-          {
-            "addonId": "aio-metadata",
-            "catalogId": "mal.studios",
-            "type": "anime",
-            "genre": "Wit Studio"
-          }
-        ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/06-wit-studio.png&w=960&output=webp&q=85"
-      },
-      {
         "id": "anime.studios.mappa",
         "title": "MAPPA",
         "tileShape": "LANDSCAPE",
@@ -658,22 +642,6 @@
           }
         ],
         "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/11-science-saru.png&w=960&output=webp&q=85"
-      },
-      {
-        "id": "anime.studios.cloverworks",
-        "title": "CloverWorks",
-        "tileShape": "LANDSCAPE",
-        "hideTitle": true,
-        "focusGifEnabled": false,
-        "catalogSources": [
-          {
-            "addonId": "aio-metadata",
-            "catalogId": "mal.studios",
-            "type": "anime",
-            "genre": "CloverWorks"
-          }
-        ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/12-cloverworks.png&w=960&output=webp&q=85"
       },
       {
         "id": "anime.studios.a-1-pictures",
