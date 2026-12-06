@@ -1,0 +1,978 @@
+[
+  {
+    "id": "kdrama.discover",
+    "title": "Discover",
+    "showAllTab": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "pinToTop": true,
+    "focusGlowEnabled": true,
+    "folders": [
+      {
+        "id": "kdrama.discover.popular",
+        "title": "Popular",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Popular",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "voteCountGte": 50
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-discover/popular/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-discover/popular/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-discover/popular/hero.jpg"
+      },
+      {
+        "id": "kdrama.discover.new",
+        "title": "New",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "type": "series",
+            "catalogId": "tmdb.discover.series.k_dramas_neu.mwv4253f"
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-discover/new/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-discover/new/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-discover/new/hero.jpg"
+      },
+      {
+        "id": "kdrama.discover.top-rated",
+        "title": "Top Rated",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Top Rated",
+            "mediaType": "TV",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "voteCountGte": 500
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-discover/top-rated/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-discover/top-rated/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-discover/top-rated/hero.jpg"
+      },
+      {
+        "id": "kdrama.discover.movies",
+        "title": "Movies",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "aio-metadata",
+            "type": "movie",
+            "catalogId": "tmdb.discover.movie.koreanische_filme.mwv46jhi"
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-discover/movies/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-discover/movies/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-discover/movies/hero.jpg"
+      }
+    ]
+  },
+  {
+    "id": "kdrama.networks",
+    "title": "Networks",
+    "showAllTab": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "pinToTop": true,
+    "focusGlowEnabled": true,
+    "folders": [
+      {
+        "id": "kdrama.networks.tvn",
+        "title": "tvN",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "tvN",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withNetworks": "866",
+              "voteCountGte": 10
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/tvn/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/tvn/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/tvn/hero.jpg"
+      },
+      {
+        "id": "kdrama.networks.jtbc",
+        "title": "JTBC",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "JTBC",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withNetworks": "885",
+              "voteCountGte": 10
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/jtbc/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/jtbc/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/jtbc/hero.jpg"
+      },
+      {
+        "id": "kdrama.networks.sbs",
+        "title": "SBS",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "SBS",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withNetworks": "156",
+              "voteCountGte": 10
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/sbs/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/sbs/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/sbs/hero.jpg"
+      },
+      {
+        "id": "kdrama.networks.mbc",
+        "title": "MBC",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "MBC",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withNetworks": "97",
+              "voteCountGte": 10
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/mbc/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/mbc/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/mbc/hero.jpg"
+      },
+      {
+        "id": "kdrama.networks.kbs2",
+        "title": "KBS2",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "KBS2",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withNetworks": "342",
+              "voteCountGte": 10
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/kbs2/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/kbs2/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/kbs2/hero.jpg"
+      },
+      {
+        "id": "kdrama.networks.ena",
+        "title": "ENA",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "ENA",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withNetworks": "5841",
+              "voteCountGte": 10
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/ena/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/ena/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/ena/hero.jpg"
+      },
+      {
+        "id": "kdrama.networks.ocn",
+        "title": "OCN",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "OCN",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withNetworks": "627",
+              "voteCountGte": 10
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/ocn/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/ocn/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/ocn/hero.jpg"
+      },
+      {
+        "id": "kdrama.networks.netflix",
+        "title": "Netflix",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Netflix",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withNetworks": "213",
+              "voteCountGte": 10
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/netflix/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/netflix/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/netflix/hero.jpg"
+      },
+      {
+        "id": "kdrama.networks.disney-plus",
+        "title": "Disney+",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Disney+",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withNetworks": "2739",
+              "voteCountGte": 10
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/disney-plus/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/disney-plus/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/disney-plus/hero.jpg"
+      },
+      {
+        "id": "kdrama.networks.tving",
+        "title": "TVING",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "TVING",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withNetworks": "3897",
+              "voteCountGte": 10
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/tving/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/tving/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/tving/hero.jpg"
+      },
+      {
+        "id": "kdrama.networks.coupang-play",
+        "title": "Coupang Play",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Coupang Play",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withNetworks": "5169",
+              "voteCountGte": 10
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/coupang-play/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/coupang-play/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/coupang-play/hero.jpg"
+      },
+      {
+        "id": "kdrama.networks.wavve",
+        "title": "wavve",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "wavve",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withNetworks": "3357",
+              "voteCountGte": 10
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/wavve/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/wavve/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-networks/wavve/hero.jpg"
+      }
+    ]
+  },
+  {
+    "id": "kdrama.genres",
+    "title": "Genres",
+    "showAllTab": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "pinToTop": true,
+    "focusGlowEnabled": true,
+    "folders": [
+      {
+        "id": "kdrama.genres.romance",
+        "title": "Romance",
+        "tileShape": "POSTER",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Romance",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withKeywords": "9840",
+              "voteCountGte": 50
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/romance/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/romance/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/romance/hero.jpg"
+      },
+      {
+        "id": "kdrama.genres.rom-com",
+        "title": "Rom-Com",
+        "tileShape": "POSTER",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Rom-Com",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withGenres": "35",
+              "withKeywords": "9840",
+              "voteCountGte": 30
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/rom-com/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/rom-com/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/rom-com/hero.jpg"
+      },
+      {
+        "id": "kdrama.genres.melodrama",
+        "title": "Melodrama",
+        "tileShape": "POSTER",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Melodrama",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withKeywords": "293016",
+              "voteCountGte": 10
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/melodrama/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/melodrama/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/melodrama/hero.jpg"
+      },
+      {
+        "id": "kdrama.genres.thriller",
+        "title": "Thriller",
+        "tileShape": "POSTER",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Thriller",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withKeywords": "316362|12565",
+              "voteCountGte": 30
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/thriller/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/thriller/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/thriller/hero.jpg"
+      },
+      {
+        "id": "kdrama.genres.crime",
+        "title": "Crime",
+        "tileShape": "POSTER",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Crime",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withGenres": "80",
+              "voteCountGte": 50
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/crime/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/crime/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/crime/hero.jpg"
+      },
+      {
+        "id": "kdrama.genres.mystery",
+        "title": "Mystery",
+        "tileShape": "POSTER",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Mystery",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withGenres": "9648",
+              "voteCountGte": 50
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/mystery/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/mystery/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/mystery/hero.jpg"
+      },
+      {
+        "id": "kdrama.genres.fantasy",
+        "title": "Fantasy",
+        "tileShape": "POSTER",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Fantasy",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withGenres": "10765",
+              "voteCountGte": 50
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/fantasy/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/fantasy/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/fantasy/hero.jpg"
+      },
+      {
+        "id": "kdrama.genres.action",
+        "title": "Action",
+        "tileShape": "POSTER",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Action",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withGenres": "10759",
+              "voteCountGte": 50
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/action/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/action/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/action/hero.jpg"
+      },
+      {
+        "id": "kdrama.genres.comedy",
+        "title": "Comedy",
+        "tileShape": "POSTER",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Comedy",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withGenres": "35",
+              "voteCountGte": 50
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/comedy/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/comedy/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/comedy/hero.jpg"
+      },
+      {
+        "id": "kdrama.genres.horror",
+        "title": "Horror & Zombies",
+        "tileShape": "POSTER",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Horror & Zombies",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withKeywords": "12377|186565|315058",
+              "voteCountGte": 10
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/horror/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/horror/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-genres/horror/hero.jpg"
+      }
+    ]
+  },
+  {
+    "id": "kdrama.themes",
+    "title": "Themes",
+    "showAllTab": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "pinToTop": true,
+    "focusGlowEnabled": true,
+    "folders": [
+      {
+        "id": "kdrama.themes.historical",
+        "title": "Historical",
+        "tileShape": "POSTER",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Historical",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withKeywords": "192772|232421|276158",
+              "voteCountGte": 20
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/historical/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/historical/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/historical/hero.jpg"
+      },
+      {
+        "id": "kdrama.themes.medical",
+        "title": "Medical",
+        "tileShape": "POSTER",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Medical",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withKeywords": "208788|11612|13005",
+              "voteCountGte": 20
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/medical/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/medical/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/medical/hero.jpg"
+      },
+      {
+        "id": "kdrama.themes.legal",
+        "title": "Legal",
+        "tileShape": "POSTER",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Legal",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withKeywords": "222517|10909|49950",
+              "voteCountGte": 20
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/legal/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/legal/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/legal/hero.jpg"
+      },
+      {
+        "id": "kdrama.themes.revenge",
+        "title": "Revenge",
+        "tileShape": "POSTER",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Revenge",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withKeywords": "9748",
+              "voteCountGte": 20
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/revenge/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/revenge/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/revenge/hero.jpg"
+      },
+      {
+        "id": "kdrama.themes.office",
+        "title": "Office",
+        "tileShape": "POSTER",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Office",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withKeywords": "6282|212796|1438",
+              "voteCountGte": 20
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/office/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/office/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/office/hero.jpg"
+      },
+      {
+        "id": "kdrama.themes.school",
+        "title": "School & Youth",
+        "tileShape": "POSTER",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "School & Youth",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withKeywords": "6270|10683|10873",
+              "voteCountGte": 20
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/school/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/school/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/school/hero.jpg"
+      },
+      {
+        "id": "kdrama.themes.family",
+        "title": "Family",
+        "tileShape": "POSTER",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Family",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withKeywords": "12279|10235",
+              "voteCountGte": 20
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/family/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/family/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/family/hero.jpg"
+      },
+      {
+        "id": "kdrama.themes.time-travel",
+        "title": "Time Travel",
+        "tileShape": "POSTER",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Time Travel",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withKeywords": "4379",
+              "voteCountGte": 10
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/time-travel/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/time-travel/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/time-travel/hero.jpg"
+      },
+      {
+        "id": "kdrama.themes.chaebol",
+        "title": "Chaebol",
+        "tileShape": "POSTER",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Chaebol",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withKeywords": "318482",
+              "voteCountGte": 10
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/chaebol/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/chaebol/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/chaebol/hero.jpg"
+      },
+      {
+        "id": "kdrama.themes.webtoon",
+        "title": "Based on a Webtoon",
+        "tileShape": "POSTER",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Based on a Webtoon",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "withKeywords": "288474",
+              "voteCountGte": 30
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/webtoon/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/webtoon/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-themes/webtoon/hero.jpg"
+      }
+    ]
+  },
+  {
+    "id": "kdrama.decades",
+    "title": "Decades",
+    "showAllTab": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "pinToTop": true,
+    "focusGlowEnabled": true,
+    "folders": [
+      {
+        "id": "kdrama.decades.2020s",
+        "title": "2020s",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "2020s",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "releaseDateGte": "2020-01-01",
+              "releaseDateLte": "2029-12-31",
+              "voteCountGte": 100
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-decades/2020s/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-decades/2020s/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-decades/2020s/hero.jpg"
+      },
+      {
+        "id": "kdrama.decades.2010s",
+        "title": "2010s",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "2010s",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "releaseDateGte": "2010-01-01",
+              "releaseDateLte": "2019-12-31",
+              "voteCountGte": 100
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-decades/2010s/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-decades/2010s/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-decades/2010s/hero.jpg"
+      },
+      {
+        "id": "kdrama.decades.2000s",
+        "title": "2000s",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "2000s",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ko",
+              "releaseDateGte": "2000-01-01",
+              "releaseDateLte": "2009-12-31",
+              "voteCountGte": 100
+            }
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-decades/2000s/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-decades/2000s/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/kdrama-decades/2000s/hero.jpg"
+      }
+    ]
+  }
+]
