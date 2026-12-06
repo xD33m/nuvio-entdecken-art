@@ -1,0 +1,21 @@
+name: TMDB lookup
+
+# Manual helper: prints network and keyword IDs for new collection folders (tools/tmdb_lookup.py).
+on:
+  workflow_dispatch:
+    inputs:
+      language: { description: "original language", default: "ko" }
+      pages:    { description: "pages of popular shows to scan (20 each)", default: "15" }
+      keywords: { description: "comma-separated keywords", default: "" }
+
+jobs:
+  lookup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python tools/tmdb_lookup.py --language "${{ inputs.language }}" --pages "${{ inputs.pages }}" --keywords "${{ inputs.keywords }}"
