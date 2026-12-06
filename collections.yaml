@@ -141,23 +141,23 @@ categories:
     extras: true
     source: { media: both, genres: [Animation], language: ja, min_votes: 300, filters: { vote_average.gte: 7 } }
     folders:
-      - { slug: action,        title: Action,        source: { genres: [Animation, Action] } }
-      - { slug: adventure,     title: Adventure,     source: { genres: [Animation, Adventure] } }
+      - { slug: action,        title: Action,        source: { genres: [Animation, Action], sort: rating } }
+      - { slug: adventure,     title: Adventure,     source: { genres: [Animation, Adventure], sort: rating } }
       - { slug: award-winning, title: Award Winning, source: { sort: rating, min_votes: 2000, filters: { vote_average.gte: 8 } } }
-      - { slug: comedy,        title: Comedy,        source: { genres: [Animation, Comedy] } }
-      - { slug: drama,         title: Drama,         source: { genres: [Animation, Drama] } }
-      - { slug: fantasy,       title: Fantasy,       source: { genres: [Animation, Fantasy] } }
+      - { slug: comedy,        title: Comedy,        source: { genres: [Animation, Comedy], sort: rating } }
+      - { slug: drama,         title: Drama,         source: { genres: [Animation, Drama], sort: rating } }
+      - { slug: fantasy,       title: Fantasy,       source: { genres: [Animation, Fantasy], sort: rating } }
       - { slug: isekai,        title: Isekai,        source: { keywords: [isekai], min_votes: 90 } }
       - { slug: romance,       title: Romance,       source: { keywords: [romance], min_votes: 150 } }
       - { slug: slice-of-life, title: Slice of Life, source: { keywords: ["slice of life"], min_votes: 90 } }
-      - { slug: sci-fi,        title: Sci-Fi,        source: { genres: [Animation, Science Fiction] } }
-      - { slug: mystery,       title: Mystery,       source: { genres: [Animation, Mystery], min_votes: 150 } }
+      - { slug: sci-fi,        title: Sci-Fi,        source: { genres: [Animation, Science Fiction], sort: rating } }
+      - { slug: mystery,       title: Mystery,       source: { genres: [Animation, Mystery], min_votes: 150, sort: rating } }
       - { slug: psychological, title: Psychological, source: { keywords: ["psychological thriller | psychological"], min_votes: 90 } }
       - { slug: supernatural,  title: Supernatural,  source: { keywords: [supernatural], min_votes: 150 } }
       - { slug: suspense,      title: Suspense,      source: { keywords: ["suspense | thriller"], min_votes: 90 } }
       - { slug: horror,        title: Horror,        source: { keywords: ["horror | gore"], min_votes: 90, filters: { vote_average.gte: 6.5 } } }
       - { slug: sports,        title: Sports,        source: { keywords: ["sports | sport"], min_votes: 60 } }
-      - { slug: mecha,         title: Mecha,         source: { keywords: [mecha], min_votes: 90 } }
+      - { slug: mecha,         title: Mecha,         source: { keywords: ["giant robot | robot"], min_votes: 90 } }
       - { slug: historical,    title: Historical,    source: { keywords: ["historical fiction | historical"], min_votes: 60 } }
       - { slug: iyashikei,     title: Iyashikei,     source: { keywords: ["iyashikei | healing"], min_votes: 30, filters: { vote_average.gte: 6.5 } } }
       - { slug: gourmet,       title: Gourmet,       source: { keywords: ["cooking | food"], min_votes: 30, filters: { vote_average.gte: 6.5 } } }
@@ -175,7 +175,7 @@ categories:
     extras: true
     source: { media: both, genres: [Animation], language: ja, min_votes: 60 }
     folders:
-      - { slug: studio-ghibli,     title: Studio Ghibli,     source: { companies: [Studio Ghibli] } }
+      - { slug: studio-ghibli,     title: Studio Ghibli,     title_logo: false, source: { companies: [Studio Ghibli] } }
       - { slug: kyoto-animation,   title: Kyoto Animation,   source: { companies: [Kyoto Animation] } }
       - { slug: madhouse,          title: Madhouse,          source: { companies: [Madhouse] } }
       - { slug: bones,             title: Bones,             source: { companies: ["BONES | Bones"] } }

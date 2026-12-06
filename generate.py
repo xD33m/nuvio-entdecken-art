@@ -45,7 +45,7 @@ from pathlib import Path
 
 import requests
 import yaml
-from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
+from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps, ImageStat
 
 ROOT = Path(__file__).resolve().parent
 ART = ROOT / "art"
@@ -1377,6 +1377,12 @@ def title_image(title: str, logo: Image.Image | None = None) -> Image.Image:
     """
     box_w, box_h = 1400, 420
     if logo is not None:
+        if logo_is_tile(logo):  # a logo printed on a solid box (Madhouse): keep only the ink, in white
+            lum = logo.convert("L")
+            if ImageStat.Stat(lum).mean[0] > 128:
+                lum = ImageOps.invert(lum)
+            logo = Image.new("RGBA", logo.size, (250, 250, 248, 0))
+            logo.putalpha(lum.point(lambda v: 0 if v < 40 else min(255, int((v - 40) * 1.4))))
         mark = prepare_logo(logo)
         k = min(box_w / mark.width, box_h / mark.height)
         return mark.resize((max(1, int(mark.width * k)), max(1, int(mark.height * k))), Image.LANCZOS)
@@ -1461,7 +1467,7 @@ def build_extras(f: dict, ctx, items: list[dict], out: Path, rotate: bool, pool:
         hero_wall(stills, HERO).save(out / "hero.jpg", "JPEG", quality=84, optimize=True, progressive=True)
         made.append("hero")
     logo = None
-    if logo_kind(f):
+    if logo_kind(f) and f.get("title_logo", True):  # title_logo: false = always the title text
         try:
             logo = find_logo(f, ctx)
         except Exception:
