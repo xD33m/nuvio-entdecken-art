@@ -546,9 +546,15 @@
         "catalogSources": [
           {
             "addonId": "aio-metadata",
-            "catalogId": "mal.studios",
-            "type": "anime",
-            "genre": "Studio Ghibli"
+            "catalogId": "tmdb.discover.movie.studios.ghibli",
+            "type": "movie",
+            "genre": "None"
+          },
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.studios.ghibli",
+            "type": "series",
+            "genre": "None"
           }
         ],
         "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/studio-ghibli/wide.jpg",
