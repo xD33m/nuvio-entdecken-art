@@ -22,8 +22,13 @@ NETWORKS = [
     ("wavve", "wavve", 3357),
 ]
 
+# no variety, talk or news shows, no kids' shows or cartoons (KBS2 showed "The Return of Superman")
+NOT_DRAMA = {"without_genres": "10764|10767|10763|10762|16"}
+
+
 def tmdb(params, sort="popularity.desc", media="tv"):
-    return {"kind": "tmdb", "params": {**KO, **params}, "sort": sort, "media": media}
+    return {"kind": "tmdb", "params": {**KO, **(NOT_DRAMA if media == "tv" else {}), **params}, "sort": sort,
+            "media": media}
 
 def addon(type_, catalog, cover):
     return {"kind": "addon", "type": type_, "catalog": catalog, "cover": cover}
@@ -73,7 +78,8 @@ PACK = [
 # TMDB discover parameter -> Nuvio filter field
 NUVIO_FILTER = {"with_original_language": "withOriginalLanguage", "with_genres": "withGenres",
                 "with_keywords": "withKeywords", "with_networks": "withNetworks", "vote_count.gte": "voteCountGte",
-                "first_air_date.gte": "releaseDateGte", "first_air_date.lte": "releaseDateLte"}
+                "first_air_date.gte": "releaseDateGte", "first_air_date.lte": "releaseDateLte",
+                "without_genres": "withoutGenres"}
 
 
 def nuvio_source(title, s):

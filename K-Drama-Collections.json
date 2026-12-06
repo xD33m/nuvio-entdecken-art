@@ -22,6 +22,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "voteCountGte": 50
             }
           }
@@ -63,6 +64,7 @@
             "sortBy": "vote_average.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "voteCountGte": 500
             }
           }
@@ -114,6 +116,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withNetworks": "866",
               "voteCountGte": 10
             }
@@ -138,6 +141,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withNetworks": "885",
               "voteCountGte": 10
             }
@@ -162,6 +166,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withNetworks": "156",
               "voteCountGte": 10
             }
@@ -186,6 +191,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withNetworks": "97",
               "voteCountGte": 10
             }
@@ -210,6 +216,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withNetworks": "342",
               "voteCountGte": 10
             }
@@ -234,6 +241,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withNetworks": "5841",
               "voteCountGte": 10
             }
@@ -258,6 +266,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withNetworks": "627",
               "voteCountGte": 10
             }
@@ -282,6 +291,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withNetworks": "213",
               "voteCountGte": 10
             }
@@ -306,6 +316,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withNetworks": "2739",
               "voteCountGte": 10
             }
@@ -330,6 +341,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withNetworks": "3897",
               "voteCountGte": 10
             }
@@ -354,6 +366,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withNetworks": "5169",
               "voteCountGte": 10
             }
@@ -378,6 +391,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withNetworks": "3357",
               "voteCountGte": 10
             }
@@ -412,6 +426,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withKeywords": "9840",
               "voteCountGte": 50
             }
@@ -436,6 +451,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withGenres": "35",
               "withKeywords": "9840",
               "voteCountGte": 30
@@ -461,6 +477,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withKeywords": "293016",
               "voteCountGte": 10
             }
@@ -485,6 +502,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withKeywords": "316362|12565",
               "voteCountGte": 30
             }
@@ -509,6 +527,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withGenres": "80",
               "voteCountGte": 50
             }
@@ -533,6 +552,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withGenres": "9648",
               "voteCountGte": 50
             }
@@ -557,6 +577,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withGenres": "10765",
               "voteCountGte": 50
             }
@@ -581,6 +602,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withGenres": "10759",
               "voteCountGte": 50
             }
@@ -605,6 +627,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withGenres": "35",
               "voteCountGte": 50
             }
@@ -629,6 +652,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withKeywords": "12377|186565|315058",
               "voteCountGte": 10
             }
@@ -663,6 +687,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withKeywords": "192772|232421|276158",
               "voteCountGte": 20
             }
@@ -687,6 +712,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withKeywords": "208788|11612|13005",
               "voteCountGte": 20
             }
@@ -711,6 +737,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withKeywords": "222517|10909|49950",
               "voteCountGte": 20
             }
@@ -735,6 +762,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withKeywords": "9748",
               "voteCountGte": 20
             }
@@ -759,6 +787,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withKeywords": "6282|212796|1438",
               "voteCountGte": 20
             }
@@ -783,6 +812,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withKeywords": "6270|10683|10873",
               "voteCountGte": 20
             }
@@ -807,6 +837,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withKeywords": "12279|10235",
               "voteCountGte": 20
             }
@@ -831,6 +862,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withKeywords": "4379",
               "voteCountGte": 10
             }
@@ -855,6 +887,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withKeywords": "318482",
               "voteCountGte": 10
             }
@@ -879,6 +912,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "withKeywords": "288474",
               "voteCountGte": 30
             }
@@ -913,6 +947,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "releaseDateGte": "2020-01-01",
               "releaseDateLte": "2029-12-31",
               "voteCountGte": 100
@@ -938,6 +973,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "releaseDateGte": "2010-01-01",
               "releaseDateLte": "2019-12-31",
               "voteCountGte": 100
@@ -963,6 +999,7 @@
             "sortBy": "popularity.desc",
             "filters": {
               "withOriginalLanguage": "ko",
+              "withoutGenres": "10764|10767|10763|10762|16",
               "releaseDateGte": "2000-01-01",
               "releaseDateLte": "2009-12-31",
               "voteCountGte": 100
