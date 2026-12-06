@@ -177,7 +177,7 @@ categories:
     folders:
       - { slug: studio-ghibli,     title: Studio Ghibli,     title_logo: false, source: { companies: [Studio Ghibli] } }
       - { slug: kyoto-animation,   title: Kyoto Animation,   source: { companies: [Kyoto Animation] } }
-      - { slug: madhouse,          title: Madhouse,          source: { companies: [Madhouse] } }
+      - { slug: madhouse,          title: Madhouse,          title_logo: false, source: { companies: [Madhouse] } }
       - { slug: bones,             title: Bones,             source: { companies: ["BONES | Bones"] } }
       - { slug: ufotable,          title: ufotable,          source: { companies: [ufotable] } }
       - { slug: mappa,             title: MAPPA,             source: { companies: [MAPPA] } }

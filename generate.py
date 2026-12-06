@@ -45,7 +45,7 @@ from pathlib import Path
 
 import requests
 import yaml
-from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps, ImageStat
+from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 
 ROOT = Path(__file__).resolve().parent
 ART = ROOT / "art"
@@ -1377,22 +1377,6 @@ def title_image(title: str, logo: Image.Image | None = None) -> Image.Image:
     """
     box_w, box_h = 1400, 420
     if logo is not None:
-        logo = logo.convert("RGBA")
-        box = logo.getchannel("A").point(lambda v: 255 if v > 16 else 0).getbbox()
-        if box:
-            logo = logo.crop(box)
-        a = logo.getchannel("A")
-        w, h = logo.size
-        e = max(2, min(w, h) // 40)
-        ring = [a.crop(b) for b in ((0, 0, w, e), (0, h - e, w, h), (0, 0, e, h), (w - e, 0, w, h))]
-        if min(ImageStat.Stat(r).mean[0] for r in ring) > 235:
-            # printed on a solid box (Madhouse): the ink is whatever is dark or cut out; make it white
-            ink = ImageChops.invert(ImageChops.multiply(a, logo.convert("L")))
-            frame = (ink.crop(b) for b in ((0, 0, w, e), (0, h - e, w, h)))
-            if min(ImageStat.Stat(f).mean[0] for f in frame) > 128:  # the box itself would turn white: a dark box
-                ink = ImageChops.multiply(a, logo.convert("L"))
-            logo = Image.new("RGBA", logo.size, (250, 250, 248, 0))
-            logo.putalpha(ink.point(lambda v: 0 if v < 40 else min(255, int((v - 40) * 1.4))))
         mark = prepare_logo(logo)
         k = min(box_w / mark.width, box_h / mark.height)
         return mark.resize((max(1, int(mark.width * k)), max(1, int(mark.height * k))), Image.LANCZOS)
