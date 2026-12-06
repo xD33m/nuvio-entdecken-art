@@ -21,7 +21,9 @@
             "genre": "None"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/86-trending.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-discover/trending/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-discover/trending/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-discover/trending/hero.jpg"
       },
       {
         "id": "anime.discover.popular",
@@ -61,7 +63,9 @@
             "genre": "None"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/87-popular.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-discover/popular/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-discover/popular/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-discover/popular/hero.jpg"
       },
       {
         "id": "anime.discover.upcoming",
@@ -77,7 +81,9 @@
             "genre": "None"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/89-upcoming.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-discover/upcoming/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-discover/upcoming/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-discover/upcoming/hero.jpg"
       }
     ]
   },
@@ -92,7 +98,7 @@
       {
         "id": "anime.genres.action",
         "title": "Action",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -103,12 +109,14 @@
             "genre": "Action"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/01-action.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/action/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/action/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/action/hero.jpg"
       },
       {
         "id": "anime.genres.adventure",
         "title": "Adventure",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -119,12 +127,14 @@
             "genre": "Adventure"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/02-adventure.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/adventure/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/adventure/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/adventure/hero.jpg"
       },
       {
         "id": "anime.genres.award-winning",
         "title": "Award Winning",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -135,12 +145,14 @@
             "genre": "Award Winning"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/04-award-winning.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/award-winning/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/award-winning/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/award-winning/hero.jpg"
       },
       {
         "id": "anime.genres.comedy",
         "title": "Comedy",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -151,12 +163,14 @@
             "genre": "Comedy"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/06-comedy.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/comedy/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/comedy/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/comedy/hero.jpg"
       },
       {
         "id": "anime.genres.drama",
         "title": "Drama",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -167,12 +181,14 @@
             "genre": "Drama"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/07-drama.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/drama/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/drama/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/drama/hero.jpg"
       },
       {
         "id": "anime.genres.fantasy",
         "title": "Fantasy",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -183,12 +199,14 @@
             "genre": "Fantasy"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/08-fantasy.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/fantasy/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/fantasy/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/fantasy/hero.jpg"
       },
       {
         "id": "anime.genres.isekai",
         "title": "Isekai",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -199,12 +217,14 @@
             "genre": "Isekai"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/38-isekai.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/isekai/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/isekai/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/isekai/hero.jpg"
       },
       {
         "id": "anime.genres.romance",
         "title": "Romance",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -215,12 +235,14 @@
             "genre": "Romance"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/13-romance.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/romance/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/romance/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/romance/hero.jpg"
       },
       {
         "id": "anime.genres.slice-of-life",
         "title": "Slice of Life",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -231,12 +253,14 @@
             "genre": "Slice of Life"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/15-slice-of-life.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/slice-of-life/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/slice-of-life/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/slice-of-life/hero.jpg"
       },
       {
         "id": "anime.genres.sci-fi",
         "title": "Sci-Fi",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -247,12 +271,14 @@
             "genre": "Sci-Fi"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/14-sci-fi.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/sci-fi/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/sci-fi/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/sci-fi/hero.jpg"
       },
       {
         "id": "anime.genres.mystery",
         "title": "Mystery",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -263,12 +289,14 @@
             "genre": "Mystery"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/12-mystery.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/mystery/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/mystery/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/mystery/hero.jpg"
       },
       {
         "id": "anime.genres.psychological",
         "title": "Psychological",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -279,12 +307,14 @@
             "genre": "Psychological"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/55-psychological.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/psychological/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/psychological/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/psychological/hero.jpg"
       },
       {
         "id": "anime.genres.supernatural",
         "title": "Supernatural",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -295,12 +325,14 @@
             "genre": "Supernatural"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/17-supernatural.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/supernatural/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/supernatural/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/supernatural/hero.jpg"
       },
       {
         "id": "anime.genres.suspense",
         "title": "Suspense",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -311,12 +343,14 @@
             "genre": "Suspense"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/18-suspense.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/suspense/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/suspense/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/suspense/hero.jpg"
       },
       {
         "id": "anime.genres.horror",
         "title": "Horror",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -327,12 +361,14 @@
             "genre": "Horror"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/11-horror.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/horror/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/horror/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/horror/hero.jpg"
       },
       {
         "id": "anime.genres.sports",
         "title": "Sports",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -343,12 +379,14 @@
             "genre": "Sports"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/16-sports.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/sports/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/sports/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/sports/hero.jpg"
       },
       {
         "id": "anime.genres.mecha",
         "title": "Mecha",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -359,12 +397,14 @@
             "genre": "Mecha"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/45-mecha.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/mecha/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/mecha/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/mecha/hero.jpg"
       },
       {
         "id": "anime.genres.historical",
         "title": "Historical",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -375,12 +415,14 @@
             "genre": "Historical"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/35-historical.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/historical/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/historical/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/historical/hero.jpg"
       },
       {
         "id": "anime.genres.iyashikei",
         "title": "Iyashikei",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -391,12 +433,14 @@
             "genre": "Iyashikei"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/39-iyashikei.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/iyashikei/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/iyashikei/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/iyashikei/hero.jpg"
       },
       {
         "id": "anime.genres.gourmet",
         "title": "Gourmet",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -407,12 +451,14 @@
             "genre": "Gourmet"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/10-gourmet.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/gourmet/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/gourmet/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/gourmet/hero.jpg"
       },
       {
         "id": "anime.genres.music",
         "title": "Music",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -423,12 +469,14 @@
             "genre": "Music"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/48-music.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/music/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/music/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/music/hero.jpg"
       },
       {
         "id": "anime.genres.shounen",
         "title": "Shounen",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -439,12 +487,14 @@
             "genre": "Shounen"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/78-shounen.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/shounen/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/shounen/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/shounen/hero.jpg"
       },
       {
         "id": "anime.genres.seinen",
         "title": "Seinen",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -455,12 +505,14 @@
             "genre": "Seinen"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/76-seinen.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/seinen/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/seinen/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/seinen/hero.jpg"
       },
       {
         "id": "anime.genres.shoujo",
         "title": "Shoujo",
-        "tileShape": "LANDSCAPE",
+        "tileShape": "POSTER",
         "hideTitle": true,
         "focusGifEnabled": false,
         "catalogSources": [
@@ -471,7 +523,9 @@
             "genre": "Shoujo"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/77-shoujo.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/shoujo/cover.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/shoujo/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-genres/shoujo/hero.jpg"
       }
     ]
   },
@@ -497,7 +551,9 @@
             "genre": "Studio Ghibli"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/01-studio-ghibli.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/studio-ghibli/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/studio-ghibli/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/studio-ghibli/hero.jpg"
       },
       {
         "id": "anime.studios.kyoto-animation",
@@ -513,7 +569,9 @@
             "genre": "Kyoto Animation"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/02-kyoto-animation.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/kyoto-animation/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/kyoto-animation/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/kyoto-animation/hero.jpg"
       },
       {
         "id": "anime.studios.madhouse",
@@ -529,7 +587,9 @@
             "genre": "Madhouse"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/03-madhouse.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/madhouse/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/madhouse/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/madhouse/hero.jpg"
       },
       {
         "id": "anime.studios.bones",
@@ -545,7 +605,9 @@
             "genre": "Bones"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/04-bones.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/bones/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/bones/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/bones/hero.jpg"
       },
       {
         "id": "anime.studios.ufotable",
@@ -561,7 +623,9 @@
             "genre": "ufotable"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/05-ufotable.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/ufotable/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/ufotable/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/ufotable/hero.jpg"
       },
       {
         "id": "anime.studios.mappa",
@@ -577,7 +641,9 @@
             "genre": "MAPPA"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/07-mappa.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/mappa/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/mappa/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/mappa/hero.jpg"
       },
       {
         "id": "anime.studios.production-ig",
@@ -593,7 +659,9 @@
             "genre": "Production I.G"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/08-production-ig.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/production-ig/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/production-ig/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/production-ig/hero.jpg"
       },
       {
         "id": "anime.studios.sunrise",
@@ -609,7 +677,9 @@
             "genre": "Sunrise"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/09-sunrise.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/sunrise/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/sunrise/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/sunrise/hero.jpg"
       },
       {
         "id": "anime.studios.trigger",
@@ -625,7 +695,9 @@
             "genre": "Trigger"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/10-trigger.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/trigger/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/trigger/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/trigger/hero.jpg"
       },
       {
         "id": "anime.studios.science-saru",
@@ -641,7 +713,9 @@
             "genre": "Science SARU"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/11-science-saru.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/science-saru/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/science-saru/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/science-saru/hero.jpg"
       },
       {
         "id": "anime.studios.a-1-pictures",
@@ -657,7 +731,9 @@
             "genre": "A-1 Pictures"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/13-a-1-pictures.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/a-1-pictures/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/a-1-pictures/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/a-1-pictures/hero.jpg"
       },
       {
         "id": "anime.studios.toei-animation",
@@ -673,7 +749,9 @@
             "genre": "Toei Animation"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/15-toei-animation.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/toei-animation/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/toei-animation/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/toei-animation/hero.jpg"
       },
       {
         "id": "anime.studios.pierrot",
@@ -689,7 +767,9 @@
             "genre": "Studio Pierrot"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/16-pierrot.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/pierrot/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/pierrot/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/pierrot/hero.jpg"
       },
       {
         "id": "anime.studios.david-production",
@@ -705,7 +785,9 @@
             "genre": "David Production"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/18-david-production.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/david-production/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/david-production/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/david-production/hero.jpg"
       },
       {
         "id": "anime.studios.orange",
@@ -721,7 +803,9 @@
             "genre": "Orange"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/19-orange.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/orange/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/orange/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/orange/hero.jpg"
       },
       {
         "id": "anime.studios.tms-entertainment",
@@ -737,7 +821,9 @@
             "genre": "TMS Entertainment"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/20-tms-entertainment.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/tms-entertainment/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/tms-entertainment/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/tms-entertainment/hero.jpg"
       },
       {
         "id": "anime.studios.gainax",
@@ -753,7 +839,9 @@
             "genre": "Gainax"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/23-gainax.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/gainax/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/gainax/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/gainax/hero.jpg"
       },
       {
         "id": "anime.studios.studio-deen",
@@ -769,7 +857,9 @@
             "genre": "Studio Deen"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/24-studio-deen.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/studio-deen/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/studio-deen/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-studios/studio-deen/hero.jpg"
       }
     ]
   },
@@ -795,7 +885,9 @@
             "genre": "None"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/85-2020s.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-decades/2020s/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-decades/2020s/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-decades/2020s/hero.jpg"
       },
       {
         "id": "anime.decades.2010s",
@@ -811,7 +903,9 @@
             "genre": "None"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/84-2010s.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-decades/2010s/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-decades/2010s/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-decades/2010s/hero.jpg"
       },
       {
         "id": "anime.decades.2000s",
@@ -827,7 +921,9 @@
             "genre": "None"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/83-2000s.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-decades/2000s/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-decades/2000s/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-decades/2000s/hero.jpg"
       },
       {
         "id": "anime.decades.1990s",
@@ -843,7 +939,9 @@
             "genre": "None"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/alternates/82-1990s.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-decades/1990s/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-decades/1990s/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-decades/1990s/hero.jpg"
       },
       {
         "id": "anime.decades.1980s",
@@ -859,7 +957,9 @@
             "genre": "None"
           }
         ],
-        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/alternates/81-1980s.png&w=960&output=webp&q=85"
+        "coverImageUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-decades/1980s/wide.jpg",
+        "titleLogoUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-decades/1980s/title.png",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/xD33m/nuvio-entdecken-art/art/art/anime-decades/1980s/hero.jpg"
       }
     ]
   }
