@@ -1,0 +1,898 @@
+[
+  {
+    "id": "anime.discover",
+    "title": "Discover",
+    "showAllTab": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "pinToTop": true,
+    "focusGlowEnabled": true,
+    "folders": [
+      {
+        "id": "anime.discover.trending",
+        "title": "Trending",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.airing",
+            "type": "anime",
+            "genre": "None"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/86-trending.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.discover.popular",
+        "title": "Popular",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.most_popular",
+            "type": "anime",
+            "genre": "None"
+          },
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.top_anime",
+            "type": "anime",
+            "genre": "None"
+          },
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.top_series",
+            "type": "anime",
+            "genre": "None"
+          },
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.top_movies",
+            "type": "anime",
+            "genre": "None"
+          },
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.most_favorites",
+            "type": "anime",
+            "genre": "None"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/87-popular.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.discover.upcoming",
+        "title": "Upcoming",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.upcoming",
+            "type": "anime",
+            "genre": "None"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/89-upcoming.png&w=960&output=webp&q=85"
+      }
+    ]
+  },
+  {
+    "id": "anime.genres",
+    "title": "Genres",
+    "showAllTab": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "pinToTop": true,
+    "focusGlowEnabled": true,
+    "folders": [
+      {
+        "id": "anime.genres.action",
+        "title": "Action",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Action"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/01-action.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.adventure",
+        "title": "Adventure",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Adventure"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/02-adventure.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.award-winning",
+        "title": "Award Winning",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Award Winning"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/04-award-winning.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.comedy",
+        "title": "Comedy",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Comedy"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/06-comedy.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.drama",
+        "title": "Drama",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Drama"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/07-drama.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.fantasy",
+        "title": "Fantasy",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Fantasy"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/08-fantasy.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.isekai",
+        "title": "Isekai",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Isekai"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/38-isekai.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.romance",
+        "title": "Romance",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Romance"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/13-romance.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.slice-of-life",
+        "title": "Slice of Life",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Slice of Life"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/15-slice-of-life.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.sci-fi",
+        "title": "Sci-Fi",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Sci-Fi"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/14-sci-fi.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.mystery",
+        "title": "Mystery",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Mystery"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/12-mystery.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.psychological",
+        "title": "Psychological",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Psychological"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/55-psychological.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.supernatural",
+        "title": "Supernatural",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Supernatural"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/17-supernatural.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.suspense",
+        "title": "Suspense",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Suspense"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/18-suspense.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.horror",
+        "title": "Horror",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Horror"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/11-horror.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.sports",
+        "title": "Sports",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Sports"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/16-sports.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.mecha",
+        "title": "Mecha",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Mecha"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/45-mecha.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.historical",
+        "title": "Historical",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Historical"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/35-historical.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.iyashikei",
+        "title": "Iyashikei",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Iyashikei"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/39-iyashikei.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.gourmet",
+        "title": "Gourmet",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Gourmet"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/10-gourmet.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.music",
+        "title": "Music",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Music"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/48-music.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.shounen",
+        "title": "Shounen",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Shounen"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/78-shounen.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.seinen",
+        "title": "Seinen",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Seinen"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/76-seinen.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.genres.shoujo",
+        "title": "Shoujo",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.genres",
+            "type": "anime",
+            "genre": "Shoujo"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/77-shoujo.png&w=960&output=webp&q=85"
+      }
+    ]
+  },
+  {
+    "id": "anime.studios",
+    "title": "Studios",
+    "showAllTab": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "pinToTop": true,
+    "focusGlowEnabled": true,
+    "folders": [
+      {
+        "id": "anime.studios.studio-ghibli",
+        "title": "Studio Ghibli",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.studios",
+            "type": "anime",
+            "genre": "Studio Ghibli"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/01-studio-ghibli.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.studios.kyoto-animation",
+        "title": "Kyoto Animation",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.studios",
+            "type": "anime",
+            "genre": "Kyoto Animation"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/02-kyoto-animation.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.studios.madhouse",
+        "title": "Madhouse",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.studios",
+            "type": "anime",
+            "genre": "Madhouse"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/03-madhouse.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.studios.bones",
+        "title": "Bones",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.studios",
+            "type": "anime",
+            "genre": "Bones"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/04-bones.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.studios.ufotable",
+        "title": "ufotable",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.studios",
+            "type": "anime",
+            "genre": "ufotable"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/05-ufotable.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.studios.wit-studio",
+        "title": "WIT Studio",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.studios",
+            "type": "anime",
+            "genre": "Wit Studio"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/06-wit-studio.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.studios.mappa",
+        "title": "MAPPA",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.studios",
+            "type": "anime",
+            "genre": "MAPPA"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/07-mappa.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.studios.production-ig",
+        "title": "Production I.G",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.studios",
+            "type": "anime",
+            "genre": "Production I.G"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/08-production-ig.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.studios.sunrise",
+        "title": "Sunrise",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.studios",
+            "type": "anime",
+            "genre": "Sunrise"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/09-sunrise.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.studios.trigger",
+        "title": "Trigger",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.studios",
+            "type": "anime",
+            "genre": "Trigger"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/10-trigger.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.studios.science-saru",
+        "title": "Science SARU",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.studios",
+            "type": "anime",
+            "genre": "Science SARU"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/11-science-saru.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.studios.cloverworks",
+        "title": "CloverWorks",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.studios",
+            "type": "anime",
+            "genre": "CloverWorks"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/12-cloverworks.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.studios.a-1-pictures",
+        "title": "A-1 Pictures",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.studios",
+            "type": "anime",
+            "genre": "A-1 Pictures"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/13-a-1-pictures.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.studios.toei-animation",
+        "title": "Toei Animation",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.studios",
+            "type": "anime",
+            "genre": "Toei Animation"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/15-toei-animation.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.studios.pierrot",
+        "title": "Pierrot",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.studios",
+            "type": "anime",
+            "genre": "Studio Pierrot"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/16-pierrot.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.studios.david-production",
+        "title": "David Production",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.studios",
+            "type": "anime",
+            "genre": "David Production"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/18-david-production.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.studios.orange",
+        "title": "Orange",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.studios",
+            "type": "anime",
+            "genre": "Orange"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/19-orange.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.studios.tms-entertainment",
+        "title": "TMS Entertainment",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.studios",
+            "type": "anime",
+            "genre": "TMS Entertainment"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/20-tms-entertainment.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.studios.gainax",
+        "title": "Gainax",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.studios",
+            "type": "anime",
+            "genre": "Gainax"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/23-gainax.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.studios.studio-deen",
+        "title": "Studio Deen",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.studios",
+            "type": "anime",
+            "genre": "Studio Deen"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/studios/24-studio-deen.png&w=960&output=webp&q=85"
+      }
+    ]
+  },
+  {
+    "id": "anime.decades",
+    "title": "Decades",
+    "showAllTab": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "pinToTop": true,
+    "focusGlowEnabled": true,
+    "folders": [
+      {
+        "id": "anime.decades.2020s",
+        "title": "2020s",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.20sDecade",
+            "type": "anime",
+            "genre": "None"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/85-2020s.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.decades.2010s",
+        "title": "2010s",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.10sDecade",
+            "type": "anime",
+            "genre": "None"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/84-2010s.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.decades.2000s",
+        "title": "2000s",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.00sDecade",
+            "type": "anime",
+            "genre": "None"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/cards/83-2000s.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.decades.1990s",
+        "title": "1990s",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.90sDecade",
+            "type": "anime",
+            "genre": "None"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/alternates/82-1990s.png&w=960&output=webp&q=85"
+      },
+      {
+        "id": "anime.decades.1980s",
+        "title": "1980s",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "mal.80sDecade",
+            "type": "anime",
+            "genre": "None"
+          }
+        ],
+        "coverImageUrl": "https://wsrv.nl/?url=raw.githubusercontent.com/Jeor/Anime/7bff9ffecc479f3ed7ebef31751501a65e36c5cc/alternates/81-1980s.png&w=960&output=webp&q=85"
+      }
+    ]
+  }
+]
