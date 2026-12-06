@@ -113,3 +113,97 @@ categories:
       # over 180 min: The Return of the King, Avengers: Endgame, The Irishman, Titanic, Schindler's List,
       # The Godfather Part II, Lawrence of Arabia, Seven Samurai, The Green Mile, Killers of the Flower Moon, Oppenheimer
       - { slug: epic,     title: "Epic",     source: { type: titles, items: ["movie/122", "movie/299534", "movie/398978", "movie/597", "movie/424", "movie/240", "movie/947", "movie/346", "movie/497", "movie/466420", "movie/872585"] } }
+
+  # ═════════════════════════════════════════════════════════════════════════
+  #  Anime profile (Anime-Collections.json). Japanese animation only (language ja +
+  #  Animation). `extras` also builds hero.jpg (Nuvio's big background) and title.png
+  #  (the big title) for every folder.
+  # ═════════════════════════════════════════════════════════════════════════
+
+  # ── Anime: Discover (landscape tiles) ────────────────────────────────────
+  - name: anime-discover
+    label: Anime Discover
+    design: fan
+    designs: [fan]
+    extras: true
+    source: { media: both, genres: [Animation], language: ja }
+    folders:
+      - { slug: trending, title: Trending, source: { media: tv, recent_days: 400, min_votes: 60 } }
+      - { slug: popular,  title: Popular,  source: { min_votes: 1500, filters: { vote_average.gte: 7.5 } } }
+      - { slug: upcoming, title: Upcoming, source: { media: tv, min_votes: 1, filters: { with_status: "1|2", vote_count.gte: 0 } } }
+
+  # ── Anime: Genres (poster tiles) ─────────────────────────────────────────
+  #  TMDB has few anime genres, so most folders use TMDB keywords ("a | b" = the first one TMDB knows).
+  - name: anime-genres
+    label: Anime Genres
+    design: backdrop
+    designs: [backdrop]
+    extras: true
+    source: { media: both, genres: [Animation], language: ja, min_votes: 300, filters: { vote_average.gte: 7 } }
+    folders:
+      - { slug: action,        title: Action,        source: { genres: [Animation, Action] } }
+      - { slug: adventure,     title: Adventure,     source: { genres: [Animation, Adventure] } }
+      - { slug: award-winning, title: Award Winning, source: { sort: rating, min_votes: 2000, filters: { vote_average.gte: 8 } } }
+      - { slug: comedy,        title: Comedy,        source: { genres: [Animation, Comedy] } }
+      - { slug: drama,         title: Drama,         source: { genres: [Animation, Drama] } }
+      - { slug: fantasy,       title: Fantasy,       source: { genres: [Animation, Fantasy] } }
+      - { slug: isekai,        title: Isekai,        source: { keywords: [isekai], min_votes: 90 } }
+      - { slug: romance,       title: Romance,       source: { keywords: [romance], min_votes: 150 } }
+      - { slug: slice-of-life, title: Slice of Life, source: { keywords: ["slice of life"], min_votes: 90 } }
+      - { slug: sci-fi,        title: Sci-Fi,        source: { genres: [Animation, Science Fiction] } }
+      - { slug: mystery,       title: Mystery,       source: { genres: [Animation, Mystery], min_votes: 150 } }
+      - { slug: psychological, title: Psychological, source: { keywords: ["psychological thriller | psychological"], min_votes: 90 } }
+      - { slug: supernatural,  title: Supernatural,  source: { keywords: [supernatural], min_votes: 150 } }
+      - { slug: suspense,      title: Suspense,      source: { keywords: ["suspense | thriller"], min_votes: 90 } }
+      - { slug: horror,        title: Horror,        source: { keywords: ["horror | gore"], min_votes: 90, filters: { vote_average.gte: 6.5 } } }
+      - { slug: sports,        title: Sports,        source: { keywords: ["sports | sport"], min_votes: 60 } }
+      - { slug: mecha,         title: Mecha,         source: { keywords: [mecha], min_votes: 90 } }
+      - { slug: historical,    title: Historical,    source: { keywords: ["historical fiction | historical"], min_votes: 60 } }
+      - { slug: iyashikei,     title: Iyashikei,     source: { keywords: ["iyashikei | healing"], min_votes: 30, filters: { vote_average.gte: 6.5 } } }
+      - { slug: gourmet,       title: Gourmet,       source: { keywords: ["cooking | food"], min_votes: 30, filters: { vote_average.gte: 6.5 } } }
+      - { slug: music,         title: Music,         source: { keywords: ["music | idol"], min_votes: 60 } }
+      - { slug: shounen,       title: Shounen,       source: { keywords: ["shounen | shonen"], min_votes: 300 } }
+      - { slug: seinen,        title: Seinen,        source: { keywords: [seinen], min_votes: 150 } }
+      - { slug: shoujo,        title: Shoujo,        source: { keywords: ["shoujo | shojo"], min_votes: 60, filters: { vote_average.gte: 6.5 } } }
+
+  # ── Anime: Studios (landscape tiles). TMDB production companies; check the log for
+  #    "company 'X' → Y" lines to see which company each name matched.
+  - name: anime-studios
+    label: Anime Studios
+    design: fan
+    designs: [fan, logo]
+    extras: true
+    source: { media: both, genres: [Animation], language: ja, min_votes: 60 }
+    folders:
+      - { slug: studio-ghibli,     title: Studio Ghibli,     source: { companies: [Studio Ghibli] } }
+      - { slug: kyoto-animation,   title: Kyoto Animation,   source: { companies: [Kyoto Animation] } }
+      - { slug: madhouse,          title: Madhouse,          source: { companies: [Madhouse] } }
+      - { slug: bones,             title: Bones,             source: { companies: ["BONES | Bones"] } }
+      - { slug: ufotable,          title: ufotable,          source: { companies: [ufotable] } }
+      - { slug: mappa,             title: MAPPA,             source: { companies: [MAPPA] } }
+      - { slug: production-ig,     title: Production I.G,    source: { companies: [Production I.G] } }
+      - { slug: sunrise,           title: Sunrise,           source: { companies: ["Sunrise | Bandai Namco Filmworks"] } }
+      - { slug: trigger,           title: Trigger,           source: { companies: ["TRIGGER | Studio Trigger"] } }
+      - { slug: science-saru,      title: Science SARU,      source: { companies: [Science SARU] } }
+      - { slug: a-1-pictures,      title: A-1 Pictures,      source: { companies: [A-1 Pictures] } }
+      - { slug: toei-animation,    title: Toei Animation,    source: { companies: [Toei Animation] } }
+      - { slug: pierrot,           title: Pierrot,           source: { companies: ["Pierrot | Studio Pierrot"] } }
+      - { slug: david-production,  title: David Production,  source: { companies: [David Production] } }
+      - { slug: orange,            title: Orange,            source: { companies: ["Orange Co., Ltd. | Orange"] } }
+      - { slug: tms-entertainment, title: TMS Entertainment, source: { companies: [TMS Entertainment] } }
+      - { slug: gainax,            title: Gainax,            source: { companies: [Gainax] } }
+      - { slug: studio-deen,       title: Studio Deen,       source: { companies: [Studio Deen] } }
+
+  # ── Anime: Decades (landscape tiles) ─────────────────────────────────────
+  - name: anime-decades
+    label: Anime Decades
+    design: mosaic
+    designs: [mosaic]
+    extras: true
+    source: { media: both, genres: [Animation], language: ja, filters: { vote_average.gte: 7 } }
+    folders:
+      - { slug: 2020s, title: 2020s, source: { years: [2020, 2029], min_votes: 600 } }
+      - { slug: 2010s, title: 2010s, source: { years: [2010, 2019], min_votes: 900 } }
+      - { slug: 2000s, title: 2000s, source: { years: [2000, 2009], min_votes: 600 } }
+      - { slug: 1990s, title: 1990s, source: { years: [1990, 1999], min_votes: 300 } }
+      - { slug: 1980s, title: 1980s, source: { years: [1980, 1989], min_votes: 150 } }

@@ -1308,7 +1308,10 @@ def pick_many(items: list[dict], slug: str, seed: str, k: int) -> list[dict]:
 
 NAME_FROM_TITLE = ("network", "provider", "company", "person", "keyword", "genre")
 FOLDER_KEYS = ("subtitle", "design", "designs", "style", "accent", "pool", "rotate", "mood", "show_title",
-               "show_subtitle")
+               "show_subtitle", "extras")
+HERO = (1920, 1080)
+HERO_POSTERS = 18   # titles fetched for the hero wall (16 backdrops are shown)
+HERO_TILES = 16
 
 
 def load_folders(cfg: dict) -> list[dict]:
@@ -1366,6 +1369,108 @@ class Ctx:
         return candidates(self.tmdb, self.res, src, int(self.settings.get("min_votes", 300)), notes)
 
 
+def title_image(title: str, logo: Image.Image | None = None) -> Image.Image:
+    """Transparent title art for Nuvio's big collection header (titleLogoUrl).
+
+    A studio/network logo (made white where it is dark) if there is one, else the folder title in
+    the cover font, white with a soft shadow.
+    """
+    box_w, box_h = 1400, 420
+    if logo is not None:
+        mark = prepare_logo(logo)
+        k = min(box_w / mark.width, box_h / mark.height)
+        return mark.resize((max(1, int(mark.width * k)), max(1, int(mark.height * k))), Image.LANCZOS)
+    text = title.upper()
+    probe = ImageDraw.Draw(Image.new("L", (10, 10)))
+    font = fit_font(probe, text, FONT_TITLE, box_w, 300, 90)
+    l, t, r, b = probe.textbbox((0, 0), text, font=font)
+    pad = max(12, font.size // 8)
+    w, h = r - l + pad * 2, b - t + pad * 2
+    shadow = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(shadow).text((pad - l, pad - t + font.size // 30), text, font=font, fill=170)
+    shadow = shadow.filter(ImageFilter.GaussianBlur(max(4, font.size // 14)))
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    img.putalpha(shadow)
+    ink = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(ink).text((pad - l, pad - t), text, font=font, fill=255)
+    white = Image.new("RGBA", (w, h), (250, 250, 248, 255))
+    img.paste(white, (0, 0), ink)
+    return img
+
+
+def perspective_coeffs(dst, src) -> list[float]:
+    """Coefficients for Image.transform(PERSPECTIVE) that map the dst quad onto the src quad."""
+    rows, rhs = [], []
+    for (x, y), (u, v) in zip(dst, src):
+        rows.append([x, y, 1, 0, 0, 0, -u * x, -u * y]); rhs.append(u)
+        rows.append([0, 0, 0, x, y, 1, -v * x, -v * y]); rhs.append(v)
+    n = 8
+    m = [r + [b] for r, b in zip(rows, rhs)]
+    for c in range(n):  # Gauss-Jordan with partial pivoting
+        piv = max(range(c, n), key=lambda r: abs(m[r][c]))
+        m[c], m[piv] = m[piv], m[c]
+        for r in range(n):
+            if r != c:
+                k = m[r][c] / m[c][c]
+                m[r] = [a - k * b for a, b in zip(m[r], m[c])]
+    return [m[i][n] / m[i][i] for i in range(n)]
+
+
+def hero_wall(backdrops, size) -> Image.Image:
+    """Nuvio's big collection background: a wall of landscape stills seen at an angle, near on the
+    right and fading into the dark on the left, where Nuvio puts the title."""
+    w, h = size
+    tw, gap = 560, 16
+    th = int(tw * 9 / 16)
+    cols, rows = 6, 7
+    iw, ih = cols * (tw + gap) + tw, rows * (th + gap)
+    wall = Image.new("RGB", (iw, ih), (8, 8, 12))
+    def tile(b):
+        t = fill(b, (tw, th), 0.5, 0.5).convert("RGBA")
+        m = Image.new("L", (tw, th), 0)
+        ImageDraw.Draw(m).rounded_rectangle((0, 0, tw - 1, th - 1), radius=tw // 40, fill=255)
+        t.putalpha(m)
+        return t
+
+    tiles = [tile(b) for b in backdrops]
+    i = 0
+    for r in range(rows):
+        x0 = -(r % 2) * tw // 2
+        for c in range(cols + 1):
+            t = tiles[i % len(tiles)]
+            i += 1
+            wall.paste(t, (x0 + c * (tw + gap), r * (th + gap)), t)
+    # the left edge of the picture shows the whole wall height (far away), the right edge only the middle (close)
+    src = [(0, 0), (iw * 0.80, ih * 0.22), (iw * 0.80, ih * 0.78), (0, ih)]
+    dst = [(0, 0), (w, 0), (w, h), (0, h)]
+    img = wall.transform((w, h), Image.PERSPECTIVE, perspective_coeffs(dst, src), Image.BICUBIC)
+    img = ImageEnhance.Color(img).enhance(0.92)
+    img = shade(img, horizontal_mask((w, h), lambda t: 255 * max(0, 1 - t / 0.72) ** 1.05))
+    img = shade(img, vertical_mask((w, h), lambda t: 150 * max(0, (t - 0.72) / 0.28) ** 1.6))
+    return img
+
+
+def build_extras(f: dict, ctx, items: list[dict], out: Path, rotate: bool, pool: int) -> list[str]:
+    """hero.jpg (a wall of the folder's stills, for Nuvio's heroBackdropUrl) and title.png."""
+    made = []
+    usable = [i for i in items if i.get("backdrop_path")][: max(pool, HERO_POSTERS)]
+    if len(usable) >= 4:
+        n = min(HERO_TILES, len(usable))
+        picked = pick_many(usable, f["path"] + ":hero", ctx.args.seed, n) if rotate else usable[:n]
+        stills = [ctx.tmdb.image(p["backdrop_path"], "w780") for p in picked]
+        hero_wall(stills, HERO).save(out / "hero.jpg", "JPEG", quality=84, optimize=True, progressive=True)
+        made.append("hero")
+    logo = None
+    if logo_kind(f):
+        try:
+            logo = find_logo(f, ctx)
+        except Exception:
+            logo = None  # fall back to the title text
+    title_image(f["title"], logo).save(out / "title.png", optimize=True)
+    made.append("title" + (" (logo)" if logo is not None else ""))
+    return made
+
+
 def build_folder(f: dict, ctx: Ctx, base: str) -> tuple[dict, str]:
     """Render one folder in every design. Returns its manifest entry and a log line.
 
@@ -1388,7 +1493,10 @@ def build_folder(f: dict, ctx: Ctx, base: str) -> tuple[dict, str]:
         if bad:
             raise ValueError(f"unknown design '{bad[0]}' (choose from {', '.join(DESIGNS)})")
         uses_titles = any(d in USES_TITLES for d in designs)
-        items = [] if args.demo or not uses_titles else ctx.items_for(f, max(POSTERS_NEEDED[d] for d in designs), notes)
+        need_n = max(POSTERS_NEEDED[d] for d in designs)
+        if f.get("extras"):
+            need_n = max(need_n, HERO_POSTERS)
+        items = [] if args.demo or not uses_titles else ctx.items_for(f, need_n, notes)
         pool = int(f.get("pool", 20))
         # Simkl folders default to "most recent first"; everything else rotates nightly
         rotate = f.get("rotate", src.get("type") != "simkl")
@@ -1479,6 +1587,15 @@ def build_folder(f: dict, ctx: Ctx, base: str) -> tuple[dict, str]:
                 if d == main:
                     raise
                 entry.setdefault("design_errors", {})[d] = str(e)
+
+        if f.get("extras") and not args.demo:
+            try:
+                out.mkdir(parents=True, exist_ok=True)
+                made = build_extras(f, ctx, items, out, rotate, pool)
+                entry["hero_url"] = f"{base}/art/{path}/hero.jpg" if "hero" in made else None
+                entry["title_url"] = f"{base}/art/{path}/title.png"
+            except Exception as e:
+                entry.setdefault("design_errors", {})["extras"] = str(e)
 
         # clear out designs this folder no longer uses (e.g. one removed from `designs:`)
         for sub in out.iterdir():
